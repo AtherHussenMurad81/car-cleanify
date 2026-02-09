@@ -1,17 +1,7 @@
 import Image from "next/image";
 import { Clock, Star, BadgeDollarSign } from "lucide-react";
 import BookingBtn from "../_components/BookingBtn";
-
-const getSingleService = async (id) => {
-  const res = await fetch(
-    `https://car-washing-system-cleanify-server.vercel.app/api/v1/services/${id}`,
-    { cache: "no-store" },
-  );
-
-  if (!res.ok) return null;
-
-  return res.json();
-};
+import { getSingleService } from "@/services/serviceAction";
 
 const ServiceDetailsPage = async ({ params }) => {
   const { slag } = await params;

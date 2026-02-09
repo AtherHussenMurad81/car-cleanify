@@ -1,10 +1,10 @@
 // import React from "react";
 import React from "react";
 
-const loading = () => {
+export const loading = ({ ch }) => {
   return (
     <div>
-      <h2 className="text-5xl animate-bounce text-center">Loading</h2>
+      <h2 className="text-5xl animate-bounce text-center">{ch}</h2>
     </div>
   );
 };
