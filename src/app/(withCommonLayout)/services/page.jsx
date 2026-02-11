@@ -2,7 +2,7 @@ import React from "react";
 import ServiceCard from "./_components/ServiceCard";
 import Container from "@/components/shared/Container";
 import ServicesSearch from "./_components/ServicesSearch";
-import { getAllServices } from "@/services/serviceAction";
+import { getAllServices } from "@/services/service.service";
 
 const ServicesPage = async ({ searchParams }) => {
   const getParams = await searchParams;

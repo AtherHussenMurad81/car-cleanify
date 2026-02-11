@@ -14,7 +14,7 @@ export const getAllServices = async (searchParams) => {
 
   const res = await fetch(
     `https://car-washing-system-cleanify-server.vercel.app/api/v1/services?${getParams}`,
-    { cache: "no-store" },
+    { cache: "force-cache" },
   );
 
   // await new Promise((resolve) => setTimeout(resolve, 1000));

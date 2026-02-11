@@ -25,16 +25,23 @@ export const reviewData = [
   },
 ];
 
+import { dbConnect } from "@/lib/dbConnect";
+
 export async function POST(request) {
   const newReviewData = await request.json();
-  console.log(newReviewData);
-  reviewData.push({ ...newReviewData, id: reviewData.length + 1 });
+
+  const reviewRes = await dbConnect("reviews");
+  const res = await reviewRes.insertOne(newReviewData);
   return Response.json({
     message: "reviewData receive",
-    review: newReviewData,
+    review: res,
   });
 }
 
 export async function GET(request) {
-  return Response.json({ reviewData, message: "reviewData is working" });
+  const reviewsRes = await dbConnect("reviews");
+
+  const reviews = await reviewsRes.find({}).toArray();
+
+  return Response.json({ reviews, message: "reviewData is working" });
 }

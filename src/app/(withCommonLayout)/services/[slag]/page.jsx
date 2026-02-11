@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Clock, Star, BadgeDollarSign } from "lucide-react";
 import BookingBtn from "../_components/BookingBtn";
-import { getSingleService } from "@/services/serviceAction";
+import { getSingleService } from "@/services/service.service";
 
 const ServiceDetailsPage = async ({ params }) => {
   const { slag } = await params;
