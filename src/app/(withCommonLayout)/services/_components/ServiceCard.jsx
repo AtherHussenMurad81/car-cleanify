@@ -13,8 +13,7 @@ export default function ServiceCard({ service }) {
     isDeleted,
     _id,
   } = service || {};
-  //   if (service.isDeleted) return null;
-  // console.log(_id);
+
   return (
     <div
       className={`relative rounded-2xl border overflow-hidden transition

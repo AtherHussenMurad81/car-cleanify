@@ -17,7 +17,7 @@ export const getAllServices = async (searchParams) => {
     { cache: "force-cache" },
   );
 
-  // await new Promise((resolve) => setTimeout(resolve, 1000));
+  await new Promise((resolve) => setTimeout(resolve, 1500));
 
   const data = await res.json();
   // console.log(data);
